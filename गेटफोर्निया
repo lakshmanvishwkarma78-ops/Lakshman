@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laxman | Software Engineer Portfolio</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; color: #333; }
+        header { background: #2c3e50; color: white; padding: 2rem; text-align: center; }
+        .container { width: 80%; margin: auto; padding: 2rem; }
+        .btn { background: #e67e22; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; }
+        .section { margin-bottom: 3rem; }
+        .project-card { border: 1px solid #ddd; padding: 1rem; margin-bottom: 1rem; border-radius: 8px; }
+        footer { text-align: center; padding: 2rem; background: #f4f4f4; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>नमस्ते, मैं लक्ष्मण हूँ</h1>
+    <p>सॉफ्टवेयर इंजीनियर | प्रॉब्लम सॉल्वर | फ्रीलांसर</p>
+    <br>
+    <a href="#contact" class="btn">मेरे साथ काम शुरू करें</a>
+</header>
+
+<div class="container">
+    <section class="section" id="about">
+        <h2>मेरे बारे में</h2>
+        <p>मैं एक अनुभवी सॉफ्टवेयर इंजीनियर हूँ। मैं जटिल आइडियाज को बेहतरीन कोड और वर्किंग एप्लीकेशन में बदलने में मदद करता हूँ। आप मुझे अपने प्रोजेक्ट्स के लिए हायर कर सकते हैं।</p>
+    </section>
+
+    <section class="section" id="services">
+        <h2>मैं आपकी कैसे मदद कर सकता हूँ?</h2>
+        <ul>
+            <li>कस्टम वेब डेवलपमेंट (React, Node.js)</li>
+            <li>मोबाइल ऐप डेवलपमेंट</li>
+            <li>API इंटीग्रेशन और बग फिक्सिंग</li>
+        </ul>
+    </section>
+
+    <section class="section" id="projects">
+        <h2>मेरे बेहतरीन प्रोजेक्ट्स</h2>
+        <div class="project-card">
+            <h3>प्रोजेक्ट 1: ई-कॉमर्स सिस्टम</h3>
+            <p>इसमें मैंने पेमेंट गेटवे और इन्वेंट्री मैनेजमेंट बनाया है।</p>
+        </div>
+        <div class="project-card">
+            <h3>प्रोजेक्ट 2: पोर्टफोलियो वेबसाइट</h3>
+            <p>क्लाइंट्स के लिए रेडी-टू-यूज़ लैंडिंग पेजेस।</p>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>संपर्क करें</h2>
+        <p>क्या आपके पास कोई आईडिया है? मुझे यहाँ ईमेल करें: <strong>laxman@email.com</strong></p>
+        <p>या सीधे जुड़ें: <a href="https://linkedin.com/in/yourname">LinkedIn Profile</a></p>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2024 लक्ष्मण | सर्वाधिकार सुरक्षित</p>
+</footer>
+
+</body>
+</html>
